@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Static Web App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #0078d7; color: #fff; padding: 1rem 2rem; }
+        nav { margin: 0; padding: 0; }
+        nav a { color: #fff; text-decoration: none; margin: 0 1rem; }
+        main { padding: 2rem; }
+        footer { background: #222; color: #fff; text-align: center; padding: 1rem 2rem; position: fixed; width: 100%; bottom: 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Static Web App</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Welcome!</h2>
+        <p>This is a simple static web app built with HTML and CSS.</p>
+        <p>Feel free to customize this template for your needs.</p>
+    </main>
+    <footer>
+        &copy; 2025 My Static Web App
+    </footer>
+</body>
+</html>
